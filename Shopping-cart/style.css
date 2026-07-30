@@ -1,0 +1,35 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align:center;
+    background:#f4f4f4;
+}
+
+.cart{
+    width:80%;
+    margin:auto;
+}
+
+.card{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    background:white;
+    margin:20px;
+    padding:20px;
+    border-radius:10px;
+}
+
+button{
+    padding:5px 10px;
+    cursor:pointer;
+}
+
+.like-btn{
+    font-size:25px;
+    cursor:pointer;
+    color:gray;
+}
+
+.like-btn.liked{
+    color:red;
+}
